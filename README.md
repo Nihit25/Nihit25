@@ -1,6 +1,6 @@
 ## ✨ Holopin Badge Wall
 
-[![@nihit_25's Holopin board](https://holopin.io/api/user/nihit_25/board?size=medium)](https://holopin.io/@nihit_25)
+[![@nihit_25's Holopin board](https://holopin.io/api/user/board?user=nihit_25)](https://holopin.io/@nihit_25)
 
 
 
